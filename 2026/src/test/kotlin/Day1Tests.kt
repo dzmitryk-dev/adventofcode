@@ -1,5 +1,6 @@
 import day1.parseInput
 import day1.part1
+import day1.part2
 import org.assertj.core.api.Assertions.assertThat
 import kotlin.test.Test
 
@@ -9,6 +10,14 @@ class Day1Tests {
     fun testPart1() {
         val expected = 186276L
         val actual = part1(parseInput(example.lines()))
+
+        assertThat(actual).isEqualTo(expected)
+    }
+
+    @Test
+    fun testPart2() {
+        val expected = 193050L
+        val actual = part2(parseInput(example.lines()))
 
         assertThat(actual).isEqualTo(expected)
     }
